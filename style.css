@@ -1,0 +1,41 @@
+    
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.text{
+  text-align: center;
+
+}
+
+.mx-auto{
+  mar
+}
+.flex{
+display: flex;
+}
+.flex-col{
+  flex-direction: column;
+}
+.items-center{
+  align-items: center;
+  justify-content: center;
+}
+.row{
+  margin: 5px;
+}
+.button{
+  padding: 20px;
+  margin: 0 3px;
+  border-radius: 10px;
+  border:2px solid black;
+  cursor: pointer;
+}
+
+.row input{
+  margin:0px;
+  padding: 10px px;
+  border:2px solid black;
+  border-radius: 8px;
+  font-size: 22px;
+
+
+}
